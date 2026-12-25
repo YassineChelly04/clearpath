@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Clearpath</string>
+    <string name="a11y_summary">Blocks the websites you choose</string>
+    <string name="a11y_description">Clearpath reads the address bar of your web browser to see which site is open, and covers the sites you blocked.\n\nIt works in Samsung Internet, Brave, Chrome, Firefox and Edge. It does not read page content or what you type, stores no addresses, and sends nothing. The app has no internet access.</string>
+    <string name="banner_line">%1$s, %2$s</string>
+</resources>
